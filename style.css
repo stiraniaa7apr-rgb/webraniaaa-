@@ -1,0 +1,166 @@
+/* ================= CSS ================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(
+        to bottom,
+        #e7d4c2,
+        #f3e7db,
+        #fff7f0
+    );
+    color: #5c4432;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header{
+    text-align: center;
+    padding: 80px 20px;
+}
+
+header h1{
+    font-size: 3rem;
+    color: #7a5a42;
+    margin-bottom: 15px;
+}
+
+header p{
+    max-width: 700px;
+    margin: auto;
+    color: #6e5440;
+}
+
+/* SECTION */
+section{
+    padding: 60px 10%;
+}
+
+/* TITLE */
+h2{
+    color: #7a5a42;
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+/* MOVIE CARD */
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card{
+    width: 320px;
+    background: rgba(255,248,240,0.75);
+    border-radius: 28px;
+    overflow: hidden;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 6px 18px rgba(92,70,50,0.12);
+    transition: 0.4s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card img{
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+}
+
+.card h3{
+    padding: 18px 18px 8px;
+    color: #6d4d36;
+}
+
+.card p{
+    padding: 0 18px 20px;
+    color: #7b604c;
+}
+
+/* MUSIC */
+.music-card{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background: rgba(255,248,240,0.75);
+    padding: 18px;
+    border-radius: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(92,70,50,0.08);
+}
+
+.music-card img{
+    width: 100px;
+    border-radius: 18px;
+}
+
+.music-card h3{
+    color: #6d4d36;
+    margin-bottom: 8px;
+}
+
+.music-card p{
+    color: #7b604c;
+}
+
+/* HOBBIES */
+.hobbies ul{
+    list-style: none;
+}
+
+.hobbies li{
+    background: rgba(255,248,240,0.75);
+    margin-bottom: 15px;
+    padding: 18px;
+    border-radius: 18px;
+    color: #6d4d36;
+    box-shadow: 0 5px 12px rgba(92,70,50,0.08);
+}
+
+/* QUOTE */
+.quote-section{
+    text-align: center;
+}
+
+.quote-section p{
+    font-style: italic;
+    color: #7b604c;
+    font-size: 1.1rem;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 35px;
+    color: #6d5440;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    header h1{
+        font-size: 2.3rem;
+    }
+
+    .music-card{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card{
+        width: 100%;
+    }
+
+}
